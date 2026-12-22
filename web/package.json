@@ -1,0 +1,21 @@
+{
+  "name": "spot-the-defect-web",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "bench:build": "vite build",
+    "bench:serve": "vite preview",
+    "bench": "vite build && node scripts/run-bench.ts"
+  },
+  "dependencies": {
+    "onnxruntime-web": "1.31.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "playwright": "1.66.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.5"
+  }
+}
