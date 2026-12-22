@@ -1,0 +1,638 @@
+{
+ "category": "chewinggum",
+ "model": "padim-small",
+ "split": "dev",
+ "threshold": 9.332087516784668,
+ "train_images": 302,
+ "validation_images": 60,
+ "data_bytes": 7996800,
+ "defective": 50,
+ "good": 71,
+ "auroc": 0.972112676056338,
+ "auroc_ci": [
+  0.9453380281690141,
+  0.9915633802816901
+ ],
+ "aupro": 0.7772884858707545,
+ "aupro_ci": [
+  0.692071326904815,
+  0.8542264237398673
+ ],
+ "caught": 47,
+ "caught_ci": [
+  0.8378265662912299,
+  0.9793854036353695
+ ],
+ "false_alarms": 11,
+ "false_alarm_ci": [
+  0.08877213299311605,
+  0.2565117732836071
+ ],
+ "scores": [
+  {
+   "image": "chewinggum/Data/Images/Anomaly/000.JPG",
+   "label": "chunk of gum missing,scratches,small cracks",
+   "score": 31.297935485839844
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/001.JPG",
+   "label": "corner missing,small cracks",
+   "score": 14.173002243041992
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/002.JPG",
+   "label": "chunk of gum missing,small cracks",
+   "score": 20.878820419311523
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/005.JPG",
+   "label": "corner missing",
+   "score": 18.185043334960938
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/008.JPG",
+   "label": "corner missing,small cracks",
+   "score": 12.57698917388916
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/010.JPG",
+   "label": "chunk of gum missing,small cracks",
+   "score": 16.676362991333008
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/011.JPG",
+   "label": "chunk of gum missing,corner missing,small cracks",
+   "score": 20.6773624420166
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/012.JPG",
+   "label": "chunk of gum missing,small cracks",
+   "score": 21.301776885986328
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/013.JPG",
+   "label": "chunk of gum missing,small cracks",
+   "score": 17.397167205810547
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/016.JPG",
+   "label": "chunk of gum missing",
+   "score": 16.447275161743164
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/018.JPG",
+   "label": "chunk of gum missing,small cracks",
+   "score": 27.401498794555664
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/020.JPG",
+   "label": "chunk of gum missing",
+   "score": 19.64613914489746
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/021.JPG",
+   "label": "chunk of gum missing,corner missing,small cracks",
+   "score": 22.63529396057129
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/022.JPG",
+   "label": "chunk of gum missing,small cracks",
+   "score": 16.75852394104004
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/023.JPG",
+   "label": "chunk of gum missing",
+   "score": 15.164962768554688
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/024.JPG",
+   "label": "chunk of gum missing",
+   "score": 22.399858474731445
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/026.JPG",
+   "label": "corner missing",
+   "score": 10.5470552444458
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/027.JPG",
+   "label": "corner missing",
+   "score": 20.103031158447266
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/029.JPG",
+   "label": "corner missing",
+   "score": 8.8331298828125
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/031.JPG",
+   "label": "corner missing",
+   "score": 8.03543472290039
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/032.JPG",
+   "label": "corner missing,scratches",
+   "score": 9.715054512023926
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/035.JPG",
+   "label": "corner missing",
+   "score": 8.715227127075195
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/041.JPG",
+   "label": "chunk of gum missing,corner missing",
+   "score": 23.61656951904297
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/044.JPG",
+   "label": "chunk of gum missing,corner missing",
+   "score": 14.43704891204834
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/045.JPG",
+   "label": "chunk of gum missing,corner missing",
+   "score": 30.256820678710938
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/048.JPG",
+   "label": "chunk of gum missing",
+   "score": 28.55477523803711
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/049.JPG",
+   "label": "chunk of gum missing",
+   "score": 18.34865379333496
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/051.JPG",
+   "label": "chunk of gum missing,small cracks",
+   "score": 20.649198532104492
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/055.JPG",
+   "label": "chunk of gum missing,corner missing,small cracks",
+   "score": 20.63658332824707
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/056.JPG",
+   "label": "chunk of gum missing",
+   "score": 27.957487106323242
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/061.JPG",
+   "label": "chunk of gum missing,small cracks",
+   "score": 22.885149002075195
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/062.JPG",
+   "label": "chunk of gum missing",
+   "score": 19.727785110473633
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/063.JPG",
+   "label": "chunk of gum missing,corner missing",
+   "score": 23.859432220458984
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/066.JPG",
+   "label": "scratches",
+   "score": 10.2188081741333
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/071.JPG",
+   "label": "scratches",
+   "score": 14.1607084274292
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/072.JPG",
+   "label": "scratches",
+   "score": 13.06283950805664
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/073.JPG",
+   "label": "scratches",
+   "score": 11.204288482666016
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/074.JPG",
+   "label": "scratches",
+   "score": 14.633271217346191
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/075.JPG",
+   "label": "similar colour spot",
+   "score": 11.160929679870605
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/078.JPG",
+   "label": "similar colour spot",
+   "score": 21.431894302368164
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/083.JPG",
+   "label": "similar colour spot",
+   "score": 25.51970672607422
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/085.JPG",
+   "label": "corner missing,similar colour spot",
+   "score": 22.726682662963867
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/088.JPG",
+   "label": "similar colour spot",
+   "score": 19.253355026245117
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/089.JPG",
+   "label": "similar colour spot",
+   "score": 18.69852066040039
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/091.JPG",
+   "label": "corner missing,similar colour spot",
+   "score": 17.010704040527344
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/092.JPG",
+   "label": "similar colour spot",
+   "score": 16.213468551635742
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/093.JPG",
+   "label": "scratches,similar colour spot,small cracks",
+   "score": 20.143890380859375
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/094.JPG",
+   "label": "similar colour spot",
+   "score": 21.90898323059082
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/095.JPG",
+   "label": "similar colour spot",
+   "score": 19.82896614074707
+  },
+  {
+   "image": "chewinggum/Data/Images/Anomaly/098.JPG",
+   "label": "similar colour spot",
+   "score": 22.123485565185547
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/003.JPG",
+   "label": "normal",
+   "score": 7.201494216918945
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/009.JPG",
+   "label": "normal",
+   "score": 10.166084289550781
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/010.JPG",
+   "label": "normal",
+   "score": 6.9452900886535645
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/020.JPG",
+   "label": "normal",
+   "score": 11.165786743164062
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/032.JPG",
+   "label": "normal",
+   "score": 16.707416534423828
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/036.JPG",
+   "label": "normal",
+   "score": 7.314466953277588
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/037.JPG",
+   "label": "normal",
+   "score": 6.737605094909668
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/038.JPG",
+   "label": "normal",
+   "score": 8.400694847106934
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/047.JPG",
+   "label": "normal",
+   "score": 6.860596179962158
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/058.JPG",
+   "label": "normal",
+   "score": 7.637958526611328
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/061.JPG",
+   "label": "normal",
+   "score": 10.60963249206543
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/062.JPG",
+   "label": "normal",
+   "score": 7.5181169509887695
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/069.JPG",
+   "label": "normal",
+   "score": 8.527033805847168
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/081.JPG",
+   "label": "normal",
+   "score": 7.101102828979492
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/083.JPG",
+   "label": "normal",
+   "score": 11.071808815002441
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/085.JPG",
+   "label": "normal",
+   "score": 8.2013578414917
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/096.JPG",
+   "label": "normal",
+   "score": 9.177228927612305
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/101.JPG",
+   "label": "normal",
+   "score": 7.410597324371338
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/108.JPG",
+   "label": "normal",
+   "score": 7.440451622009277
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/131.JPG",
+   "label": "normal",
+   "score": 9.130231857299805
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/136.JPG",
+   "label": "normal",
+   "score": 6.667397975921631
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/140.JPG",
+   "label": "normal",
+   "score": 8.507877349853516
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/144.JPG",
+   "label": "normal",
+   "score": 8.512289047241211
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/158.JPG",
+   "label": "normal",
+   "score": 8.014025688171387
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/166.JPG",
+   "label": "normal",
+   "score": 6.312305450439453
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/169.JPG",
+   "label": "normal",
+   "score": 7.629424095153809
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/181.JPG",
+   "label": "normal",
+   "score": 6.855210304260254
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/182.JPG",
+   "label": "normal",
+   "score": 7.644869327545166
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/185.JPG",
+   "label": "normal",
+   "score": 11.380364418029785
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/189.JPG",
+   "label": "normal",
+   "score": 7.274923801422119
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/194.JPG",
+   "label": "normal",
+   "score": 8.23301887512207
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/204.JPG",
+   "label": "normal",
+   "score": 7.751102924346924
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/208.JPG",
+   "label": "normal",
+   "score": 6.790414810180664
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/215.JPG",
+   "label": "normal",
+   "score": 7.608443260192871
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/224.JPG",
+   "label": "normal",
+   "score": 7.771246910095215
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/226.JPG",
+   "label": "normal",
+   "score": 7.294627666473389
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/237.JPG",
+   "label": "normal",
+   "score": 8.71046257019043
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/246.JPG",
+   "label": "normal",
+   "score": 7.337034225463867
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/251.JPG",
+   "label": "normal",
+   "score": 6.981467247009277
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/268.JPG",
+   "label": "normal",
+   "score": 11.596527099609375
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/271.JPG",
+   "label": "normal",
+   "score": 10.686395645141602
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/299.JPG",
+   "label": "normal",
+   "score": 7.523736476898193
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/302.JPG",
+   "label": "normal",
+   "score": 7.108195781707764
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/321.JPG",
+   "label": "normal",
+   "score": 7.022291660308838
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/338.JPG",
+   "label": "normal",
+   "score": 8.615056037902832
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/339.JPG",
+   "label": "normal",
+   "score": 6.658633708953857
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/343.JPG",
+   "label": "normal",
+   "score": 10.114365577697754
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/364.JPG",
+   "label": "normal",
+   "score": 10.621365547180176
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/381.JPG",
+   "label": "normal",
+   "score": 8.029483795166016
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/385.JPG",
+   "label": "normal",
+   "score": 6.483705043792725
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/397.JPG",
+   "label": "normal",
+   "score": 7.302013874053955
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/398.JPG",
+   "label": "normal",
+   "score": 6.66834831237793
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/400.JPG",
+   "label": "normal",
+   "score": 7.380197048187256
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/404.JPG",
+   "label": "normal",
+   "score": 6.592774391174316
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/406.JPG",
+   "label": "normal",
+   "score": 9.123388290405273
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/415.JPG",
+   "label": "normal",
+   "score": 6.8719682693481445
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/418.JPG",
+   "label": "normal",
+   "score": 8.763053894042969
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/436.JPG",
+   "label": "normal",
+   "score": 6.634214401245117
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/440.JPG",
+   "label": "normal",
+   "score": 6.774228572845459
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/441.JPG",
+   "label": "normal",
+   "score": 8.49482536315918
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/444.JPG",
+   "label": "normal",
+   "score": 7.50035285949707
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/445.JPG",
+   "label": "normal",
+   "score": 7.518609523773193
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/446.JPG",
+   "label": "normal",
+   "score": 8.887222290039062
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/449.JPG",
+   "label": "normal",
+   "score": 6.870173931121826
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/452.JPG",
+   "label": "normal",
+   "score": 9.601709365844727
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/457.JPG",
+   "label": "normal",
+   "score": 7.39258337020874
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/460.JPG",
+   "label": "normal",
+   "score": 7.262320041656494
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/461.JPG",
+   "label": "normal",
+   "score": 7.57336950302124
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/500.JPG",
+   "label": "normal",
+   "score": 8.00269603729248
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/501.JPG",
+   "label": "normal",
+   "score": 7.719354152679443
+  },
+  {
+   "image": "chewinggum/Data/Images/Normal/502.JPG",
+   "label": "normal",
+   "score": 6.465844631195068
+  }
+ ]
+}

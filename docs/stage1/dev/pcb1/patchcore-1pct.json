@@ -1,0 +1,983 @@
+{
+ "category": "pcb1",
+ "model": "patchcore-1pct",
+ "split": "dev",
+ "threshold": 1.7581357955932617,
+ "train_images": 602,
+ "validation_images": 121,
+ "data_bytes": 7248384,
+ "defective": 50,
+ "good": 140,
+ "auroc": 0.9424285714285715,
+ "auroc_ci": [
+  0.9009785714285714,
+  0.9747142857142858
+ ],
+ "aupro": 0.8487154402345009,
+ "aupro_ci": [
+  0.771305165821815,
+  0.9172656510886432
+ ],
+ "caught": 39,
+ "caught_ci": [
+  0.6475818431054045,
+  0.8724621377569771
+ ],
+ "false_alarms": 5,
+ "false_alarm_ci": [
+  0.01534948926721527,
+  0.08087858383541985
+ ],
+ "scores": [
+  {
+   "image": "pcb1/Data/Images/Anomaly/001.JPG",
+   "label": "bent",
+   "score": 2.023906946182251
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/003.JPG",
+   "label": "bent",
+   "score": 2.313591957092285
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/004.JPG",
+   "label": "bent",
+   "score": 2.4540839195251465
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/007.JPG",
+   "label": "bent",
+   "score": 2.0489723682403564
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/008.JPG",
+   "label": "bent",
+   "score": 2.676572322845459
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/009.JPG",
+   "label": "bent,melt",
+   "score": 2.7693569660186768
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/011.JPG",
+   "label": "bent",
+   "score": 2.6797943115234375
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/012.JPG",
+   "label": "bent",
+   "score": 2.505798578262329
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/017.JPG",
+   "label": "melt",
+   "score": 1.6654396057128906
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/019.JPG",
+   "label": "melt",
+   "score": 1.8541210889816284
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/020.JPG",
+   "label": "melt,scratch",
+   "score": 1.6764003038406372
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/022.JPG",
+   "label": "melt",
+   "score": 1.7822033166885376
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/024.JPG",
+   "label": "melt",
+   "score": 1.778316855430603
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/025.JPG",
+   "label": "melt",
+   "score": 1.6848502159118652
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/027.JPG",
+   "label": "melt",
+   "score": 1.7036395072937012
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/031.JPG",
+   "label": "melt",
+   "score": 1.953310489654541
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/032.JPG",
+   "label": "melt",
+   "score": 2.2942488193511963
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/033.JPG",
+   "label": "melt",
+   "score": 1.595151424407959
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/034.JPG",
+   "label": "melt",
+   "score": 1.8998234272003174
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/036.JPG",
+   "label": "melt",
+   "score": 1.8482156991958618
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/038.JPG",
+   "label": "melt",
+   "score": 2.1500906944274902
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/042.JPG",
+   "label": "missing",
+   "score": 2.4059813022613525
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/044.JPG",
+   "label": "missing",
+   "score": 3.106933355331421
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/046.JPG",
+   "label": "missing",
+   "score": 4.00564432144165
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/049.JPG",
+   "label": "missing",
+   "score": 2.062286138534546
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/050.JPG",
+   "label": "missing",
+   "score": 4.017544746398926
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/052.JPG",
+   "label": "missing",
+   "score": 1.7759298086166382
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/054.JPG",
+   "label": "missing",
+   "score": 3.124361515045166
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/055.JPG",
+   "label": "missing",
+   "score": 2.973886013031006
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/056.JPG",
+   "label": "missing",
+   "score": 2.7752249240875244
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/060.JPG",
+   "label": "melt",
+   "score": 1.599645733833313
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/063.JPG",
+   "label": "melt",
+   "score": 1.971374273300171
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/064.JPG",
+   "label": "melt",
+   "score": 2.021589994430542
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/065.JPG",
+   "label": "melt",
+   "score": 2.1334996223449707
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/067.JPG",
+   "label": "melt",
+   "score": 1.7074010372161865
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/069.JPG",
+   "label": "melt,scratch",
+   "score": 1.923096776008606
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/072.JPG",
+   "label": "melt",
+   "score": 2.0458903312683105
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/073.JPG",
+   "label": "melt",
+   "score": 1.8486851453781128
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/074.JPG",
+   "label": "melt",
+   "score": 1.6726129055023193
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/078.JPG",
+   "label": "melt",
+   "score": 2.149601459503174
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/081.JPG",
+   "label": "melt",
+   "score": 1.7538557052612305
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/082.JPG",
+   "label": "melt",
+   "score": 2.1089980602264404
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/086.JPG",
+   "label": "scratch",
+   "score": 2.0569629669189453
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/092.JPG",
+   "label": "scratch",
+   "score": 2.0273866653442383
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/093.JPG",
+   "label": "scratch",
+   "score": 2.204115629196167
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/094.JPG",
+   "label": "scratch",
+   "score": 1.7316157817840576
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/095.JPG",
+   "label": "scratch",
+   "score": 2.1192901134490967
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/096.JPG",
+   "label": "scratch",
+   "score": 1.64504873752594
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/097.JPG",
+   "label": "melt,scratch",
+   "score": 1.7727878093719482
+  },
+  {
+   "image": "pcb1/Data/Images/Anomaly/098.JPG",
+   "label": "scratch",
+   "score": 1.8907238245010376
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0022.JPG",
+   "label": "normal",
+   "score": 1.6585067510604858
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0035.JPG",
+   "label": "normal",
+   "score": 1.6672744750976562
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0036.JPG",
+   "label": "normal",
+   "score": 1.5682097673416138
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0037.JPG",
+   "label": "normal",
+   "score": 1.5712450742721558
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0040.JPG",
+   "label": "normal",
+   "score": 1.5217852592468262
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0048.JPG",
+   "label": "normal",
+   "score": 1.637833595275879
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0052.JPG",
+   "label": "normal",
+   "score": 1.5051825046539307
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0064.JPG",
+   "label": "normal",
+   "score": 1.6097168922424316
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0072.JPG",
+   "label": "normal",
+   "score": 1.5881248712539673
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0090.JPG",
+   "label": "normal",
+   "score": 1.6567922830581665
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0094.JPG",
+   "label": "normal",
+   "score": 1.6328860521316528
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0097.JPG",
+   "label": "normal",
+   "score": 1.5680291652679443
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0116.JPG",
+   "label": "normal",
+   "score": 1.6020030975341797
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0148.JPG",
+   "label": "normal",
+   "score": 1.6140283346176147
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0151.JPG",
+   "label": "normal",
+   "score": 1.5829987525939941
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0162.JPG",
+   "label": "normal",
+   "score": 1.6444523334503174
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0165.JPG",
+   "label": "normal",
+   "score": 1.5749019384384155
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0168.JPG",
+   "label": "normal",
+   "score": 1.581359624862671
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0174.JPG",
+   "label": "normal",
+   "score": 1.5688141584396362
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0195.JPG",
+   "label": "normal",
+   "score": 1.5906137228012085
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0199.JPG",
+   "label": "normal",
+   "score": 1.581335425376892
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0210.JPG",
+   "label": "normal",
+   "score": 1.6602377891540527
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0211.JPG",
+   "label": "normal",
+   "score": 1.619767189025879
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0233.JPG",
+   "label": "normal",
+   "score": 1.5660637617111206
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0235.JPG",
+   "label": "normal",
+   "score": 1.5620934963226318
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0244.JPG",
+   "label": "normal",
+   "score": 1.6457741260528564
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0248.JPG",
+   "label": "normal",
+   "score": 1.6269384622573853
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0249.JPG",
+   "label": "normal",
+   "score": 1.5667568445205688
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0253.JPG",
+   "label": "normal",
+   "score": 1.5929012298583984
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0271.JPG",
+   "label": "normal",
+   "score": 1.870274543762207
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0278.JPG",
+   "label": "normal",
+   "score": 1.6884955167770386
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0279.JPG",
+   "label": "normal",
+   "score": 1.5682134628295898
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0289.JPG",
+   "label": "normal",
+   "score": 1.5675698518753052
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0296.JPG",
+   "label": "normal",
+   "score": 1.5818853378295898
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0304.JPG",
+   "label": "normal",
+   "score": 1.593143105506897
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0325.JPG",
+   "label": "normal",
+   "score": 1.6099437475204468
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0331.JPG",
+   "label": "normal",
+   "score": 1.5872628688812256
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0349.JPG",
+   "label": "normal",
+   "score": 1.5888596773147583
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0360.JPG",
+   "label": "normal",
+   "score": 1.6162673234939575
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0365.JPG",
+   "label": "normal",
+   "score": 1.6104696989059448
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0375.JPG",
+   "label": "normal",
+   "score": 1.7236281633377075
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0380.JPG",
+   "label": "normal",
+   "score": 1.735028624534607
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0381.JPG",
+   "label": "normal",
+   "score": 1.5367662906646729
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0386.JPG",
+   "label": "normal",
+   "score": 1.556799292564392
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0388.JPG",
+   "label": "normal",
+   "score": 1.53964364528656
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0390.JPG",
+   "label": "normal",
+   "score": 1.5420920848846436
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0394.JPG",
+   "label": "normal",
+   "score": 1.628951907157898
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0402.JPG",
+   "label": "normal",
+   "score": 1.701896071434021
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0407.JPG",
+   "label": "normal",
+   "score": 1.6256905794143677
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0420.JPG",
+   "label": "normal",
+   "score": 1.5826592445373535
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0423.JPG",
+   "label": "normal",
+   "score": 1.6716456413269043
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0424.JPG",
+   "label": "normal",
+   "score": 1.5761876106262207
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0431.JPG",
+   "label": "normal",
+   "score": 1.6858433485031128
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0450.JPG",
+   "label": "normal",
+   "score": 1.547951102256775
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0459.JPG",
+   "label": "normal",
+   "score": 1.5827677249908447
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0467.JPG",
+   "label": "normal",
+   "score": 1.665162444114685
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0468.JPG",
+   "label": "normal",
+   "score": 1.6352444887161255
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0478.JPG",
+   "label": "normal",
+   "score": 1.7174400091171265
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0482.JPG",
+   "label": "normal",
+   "score": 1.6032158136367798
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0487.JPG",
+   "label": "normal",
+   "score": 1.6191099882125854
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0496.JPG",
+   "label": "normal",
+   "score": 1.5791019201278687
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0498.JPG",
+   "label": "normal",
+   "score": 1.613083839416504
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0502.JPG",
+   "label": "normal",
+   "score": 1.6460996866226196
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0504.JPG",
+   "label": "normal",
+   "score": 1.5677305459976196
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0507.JPG",
+   "label": "normal",
+   "score": 1.582605004310608
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0508.JPG",
+   "label": "normal",
+   "score": 1.6263996362686157
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0517.JPG",
+   "label": "normal",
+   "score": 1.6202222108840942
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0526.JPG",
+   "label": "normal",
+   "score": 1.7095880508422852
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0529.JPG",
+   "label": "normal",
+   "score": 1.5875951051712036
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0535.JPG",
+   "label": "normal",
+   "score": 1.5461984872817993
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0536.JPG",
+   "label": "normal",
+   "score": 1.6485739946365356
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0537.JPG",
+   "label": "normal",
+   "score": 1.5869137048721313
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0546.JPG",
+   "label": "normal",
+   "score": 1.6043992042541504
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0548.JPG",
+   "label": "normal",
+   "score": 1.5868500471115112
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0556.JPG",
+   "label": "normal",
+   "score": 1.682705283164978
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0570.JPG",
+   "label": "normal",
+   "score": 1.6353535652160645
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0571.JPG",
+   "label": "normal",
+   "score": 1.6523813009262085
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0579.JPG",
+   "label": "normal",
+   "score": 1.6535542011260986
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0581.JPG",
+   "label": "normal",
+   "score": 1.6884028911590576
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0592.JPG",
+   "label": "normal",
+   "score": 1.5595957040786743
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0595.JPG",
+   "label": "normal",
+   "score": 1.6533418893814087
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0600.JPG",
+   "label": "normal",
+   "score": 1.5838452577590942
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0617.JPG",
+   "label": "normal",
+   "score": 1.616959810256958
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0624.JPG",
+   "label": "normal",
+   "score": 1.6156021356582642
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0634.JPG",
+   "label": "normal",
+   "score": 1.6482419967651367
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0635.JPG",
+   "label": "normal",
+   "score": 1.629184365272522
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0642.JPG",
+   "label": "normal",
+   "score": 1.6705641746520996
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0647.JPG",
+   "label": "normal",
+   "score": 1.7400645017623901
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0649.JPG",
+   "label": "normal",
+   "score": 1.5482908487319946
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0657.JPG",
+   "label": "normal",
+   "score": 1.663914680480957
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0660.JPG",
+   "label": "normal",
+   "score": 1.6328405141830444
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0662.JPG",
+   "label": "normal",
+   "score": 1.8339372873306274
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0673.JPG",
+   "label": "normal",
+   "score": 1.6638836860656738
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0674.JPG",
+   "label": "normal",
+   "score": 1.6359063386917114
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0675.JPG",
+   "label": "normal",
+   "score": 1.5841120481491089
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0676.JPG",
+   "label": "normal",
+   "score": 1.68581223487854
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0677.JPG",
+   "label": "normal",
+   "score": 1.6340012550354004
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0687.JPG",
+   "label": "normal",
+   "score": 1.6877769231796265
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0692.JPG",
+   "label": "normal",
+   "score": 1.7800942659378052
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0705.JPG",
+   "label": "normal",
+   "score": 1.6950953006744385
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0714.JPG",
+   "label": "normal",
+   "score": 1.6852084398269653
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0724.JPG",
+   "label": "normal",
+   "score": 1.646744966506958
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0729.JPG",
+   "label": "normal",
+   "score": 1.5568844079971313
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0741.JPG",
+   "label": "normal",
+   "score": 1.6388784646987915
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0742.JPG",
+   "label": "normal",
+   "score": 1.6964821815490723
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0747.JPG",
+   "label": "normal",
+   "score": 1.5488355159759521
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0755.JPG",
+   "label": "normal",
+   "score": 1.750955581665039
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0759.JPG",
+   "label": "normal",
+   "score": 1.6637334823608398
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0771.JPG",
+   "label": "normal",
+   "score": 1.692629337310791
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0777.JPG",
+   "label": "normal",
+   "score": 1.6882412433624268
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0778.JPG",
+   "label": "normal",
+   "score": 1.614053726196289
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0788.JPG",
+   "label": "normal",
+   "score": 1.7227481603622437
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0794.JPG",
+   "label": "normal",
+   "score": 1.8071568012237549
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0798.JPG",
+   "label": "normal",
+   "score": 1.7162013053894043
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0802.JPG",
+   "label": "normal",
+   "score": 1.628307819366455
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0815.JPG",
+   "label": "normal",
+   "score": 1.7957314252853394
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0816.JPG",
+   "label": "normal",
+   "score": 1.5900890827178955
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0823.JPG",
+   "label": "normal",
+   "score": 1.676120400428772
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0825.JPG",
+   "label": "normal",
+   "score": 1.741237998008728
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0852.JPG",
+   "label": "normal",
+   "score": 1.5596396923065186
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0858.JPG",
+   "label": "normal",
+   "score": 1.5256181955337524
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0861.JPG",
+   "label": "normal",
+   "score": 1.508137583732605
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0867.JPG",
+   "label": "normal",
+   "score": 1.615770697593689
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0871.JPG",
+   "label": "normal",
+   "score": 1.5697730779647827
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0878.JPG",
+   "label": "normal",
+   "score": 1.568929672241211
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0904.JPG",
+   "label": "normal",
+   "score": 1.6413886547088623
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0910.JPG",
+   "label": "normal",
+   "score": 1.7344244718551636
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0924.JPG",
+   "label": "normal",
+   "score": 1.6319481134414673
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0925.JPG",
+   "label": "normal",
+   "score": 1.6120163202285767
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0929.JPG",
+   "label": "normal",
+   "score": 1.6662765741348267
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0933.JPG",
+   "label": "normal",
+   "score": 1.7412337064743042
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0948.JPG",
+   "label": "normal",
+   "score": 1.630905032157898
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0955.JPG",
+   "label": "normal",
+   "score": 1.5855971574783325
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0960.JPG",
+   "label": "normal",
+   "score": 1.5531857013702393
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0968.JPG",
+   "label": "normal",
+   "score": 1.510602355003357
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0971.JPG",
+   "label": "normal",
+   "score": 1.632021427154541
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0976.JPG",
+   "label": "normal",
+   "score": 1.5521962642669678
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0980.JPG",
+   "label": "normal",
+   "score": 1.5698168277740479
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0991.JPG",
+   "label": "normal",
+   "score": 1.5932514667510986
+  },
+  {
+   "image": "pcb1/Data/Images/Normal/0992.JPG",
+   "label": "normal",
+   "score": 1.5829412937164307
+  }
+ ]
+}

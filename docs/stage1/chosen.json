@@ -1,0 +1,5 @@
+{
+  "model": "patchcore-1pct",
+  "chosen_on": "development split",
+  "reason": "Highest image AUROC and most defects caught in all three categories. Data per category is small enough for the browser (under 8 MB). Its heatmap score is lower than PaDiM's on pcb1. It is slower than PaDiM-small in the Stage 0 browser test but within the 1 s limit."
+}

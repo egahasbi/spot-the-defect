@@ -1,0 +1,633 @@
+{
+ "category": "cashew",
+ "model": "padim-small",
+ "split": "dev",
+ "threshold": 13.768354415893555,
+ "train_images": 300,
+ "validation_images": 60,
+ "data_bytes": 7996800,
+ "defective": 50,
+ "good": 70,
+ "auroc": 0.8625714285714285,
+ "auroc_ci": [
+  0.790092857142857,
+  0.9185857142857143
+ ],
+ "aupro": 0.7783802250222427,
+ "aupro_ci": [
+  0.6944311249076525,
+  0.8580874259860556
+ ],
+ "caught": 18,
+ "caught_ci": [
+  0.24138562967182875,
+  0.4985923798969805
+ ],
+ "false_alarms": 1,
+ "false_alarm_ci": [
+  0.002526181403234866,
+  0.07658369703926908
+ ],
+ "scores": [
+  {
+   "image": "cashew/Data/Images/Anomaly/000.JPG",
+   "label": "burnt,corner or edge breakage",
+   "score": 13.944671630859375
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/001.JPG",
+   "label": "burnt",
+   "score": 6.789362907409668
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/003.JPG",
+   "label": "burnt",
+   "score": 6.866070747375488
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/006.JPG",
+   "label": "burnt",
+   "score": 13.858875274658203
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/007.JPG",
+   "label": "burnt",
+   "score": 13.001980781555176
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/009.JPG",
+   "label": "burnt,different colour spot",
+   "score": 8.552140235900879
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/010.JPG",
+   "label": "burnt",
+   "score": 7.532604694366455
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/012.JPG",
+   "label": "corner or edge breakage",
+   "score": 16.908628463745117
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/013.JPG",
+   "label": "corner or edge breakage",
+   "score": 11.177362442016602
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/014.JPG",
+   "label": "corner or edge breakage",
+   "score": 18.819198608398438
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/015.JPG",
+   "label": "corner or edge breakage",
+   "score": 8.323281288146973
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/023.JPG",
+   "label": "corner or edge breakage",
+   "score": 10.801238059997559
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/024.JPG",
+   "label": "corner or edge breakage",
+   "score": 10.66163444519043
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/026.JPG",
+   "label": "different colour spot",
+   "score": 22.840185165405273
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/027.JPG",
+   "label": "different colour spot",
+   "score": 19.017316818237305
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/030.JPG",
+   "label": "different colour spot",
+   "score": 22.68400764465332
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/031.JPG",
+   "label": "different colour spot",
+   "score": 25.58573341369629
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/032.JPG",
+   "label": "middle breakage",
+   "score": 24.847105026245117
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/033.JPG",
+   "label": "middle breakage",
+   "score": 16.2139835357666
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/035.JPG",
+   "label": "middle breakage",
+   "score": 15.96829605102539
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/037.JPG",
+   "label": "middle breakage,small holes",
+   "score": 19.156612396240234
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/043.JPG",
+   "label": "small holes",
+   "score": 14.032598495483398
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/044.JPG",
+   "label": "same colour spot",
+   "score": 6.990962028503418
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/045.JPG",
+   "label": "same colour spot",
+   "score": 13.127832412719727
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/048.JPG",
+   "label": "corner or edge breakage",
+   "score": 7.360967636108398
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/049.JPG",
+   "label": "same colour spot",
+   "score": 6.2691216468811035
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/053.JPG",
+   "label": "same colour spot",
+   "score": 6.490668296813965
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/055.JPG",
+   "label": "different colour spot,small holes",
+   "score": 7.775912761688232
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/056.JPG",
+   "label": "same colour spot",
+   "score": 7.3316168785095215
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/060.JPG",
+   "label": "different colour spot,same colour spot",
+   "score": 9.001249313354492
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/061.JPG",
+   "label": "small holes",
+   "score": 12.802105903625488
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/062.JPG",
+   "label": "small holes",
+   "score": 10.613045692443848
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/067.JPG",
+   "label": "small holes",
+   "score": 8.493133544921875
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/069.JPG",
+   "label": "small holes",
+   "score": 7.9113688468933105
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/071.JPG",
+   "label": "small holes",
+   "score": 9.453238487243652
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/073.JPG",
+   "label": "small holes",
+   "score": 9.996973037719727
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/075.JPG",
+   "label": "small holes",
+   "score": 8.920792579650879
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/076.JPG",
+   "label": "small holes",
+   "score": 16.904335021972656
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/077.JPG",
+   "label": "small holes",
+   "score": 12.411197662353516
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/078.JPG",
+   "label": "small scratches",
+   "score": 7.737620830535889
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/079.JPG",
+   "label": "small scratches",
+   "score": 6.736474990844727
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/081.JPG",
+   "label": "small scratches",
+   "score": 14.046342849731445
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/084.JPG",
+   "label": "small scratches",
+   "score": 9.297093391418457
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/085.JPG",
+   "label": "small scratches",
+   "score": 12.208822250366211
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/087.JPG",
+   "label": "small scratches",
+   "score": 7.393311023712158
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/089.JPG",
+   "label": "small scratches",
+   "score": 7.219934463500977
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/092.JPG",
+   "label": "corner or edge breakage,small scratches",
+   "score": 8.228689193725586
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/095.JPG",
+   "label": "stuck together",
+   "score": 22.796463012695312
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/097.JPG",
+   "label": "stuck together",
+   "score": 28.380615234375
+  },
+  {
+   "image": "cashew/Data/Images/Anomaly/099.JPG",
+   "label": "stuck together",
+   "score": 20.828454971313477
+  },
+  {
+   "image": "cashew/Data/Images/Normal/012.JPG",
+   "label": "normal",
+   "score": 7.557012557983398
+  },
+  {
+   "image": "cashew/Data/Images/Normal/015.JPG",
+   "label": "normal",
+   "score": 7.08170223236084
+  },
+  {
+   "image": "cashew/Data/Images/Normal/016.JPG",
+   "label": "normal",
+   "score": 7.112427711486816
+  },
+  {
+   "image": "cashew/Data/Images/Normal/017.JPG",
+   "label": "normal",
+   "score": 6.566559791564941
+  },
+  {
+   "image": "cashew/Data/Images/Normal/023.JPG",
+   "label": "normal",
+   "score": 6.551971912384033
+  },
+  {
+   "image": "cashew/Data/Images/Normal/032.JPG",
+   "label": "normal",
+   "score": 5.509474754333496
+  },
+  {
+   "image": "cashew/Data/Images/Normal/035.JPG",
+   "label": "normal",
+   "score": 8.187911033630371
+  },
+  {
+   "image": "cashew/Data/Images/Normal/053.JPG",
+   "label": "normal",
+   "score": 6.754539489746094
+  },
+  {
+   "image": "cashew/Data/Images/Normal/056.JPG",
+   "label": "normal",
+   "score": 7.318650722503662
+  },
+  {
+   "image": "cashew/Data/Images/Normal/060.JPG",
+   "label": "normal",
+   "score": 11.402570724487305
+  },
+  {
+   "image": "cashew/Data/Images/Normal/075.JPG",
+   "label": "normal",
+   "score": 6.550296306610107
+  },
+  {
+   "image": "cashew/Data/Images/Normal/080.JPG",
+   "label": "normal",
+   "score": 7.556484222412109
+  },
+  {
+   "image": "cashew/Data/Images/Normal/083.JPG",
+   "label": "normal",
+   "score": 5.846221446990967
+  },
+  {
+   "image": "cashew/Data/Images/Normal/086.JPG",
+   "label": "normal",
+   "score": 7.122250080108643
+  },
+  {
+   "image": "cashew/Data/Images/Normal/090.JPG",
+   "label": "normal",
+   "score": 6.868899345397949
+  },
+  {
+   "image": "cashew/Data/Images/Normal/101.JPG",
+   "label": "normal",
+   "score": 6.183165073394775
+  },
+  {
+   "image": "cashew/Data/Images/Normal/110.JPG",
+   "label": "normal",
+   "score": 9.270845413208008
+  },
+  {
+   "image": "cashew/Data/Images/Normal/112.JPG",
+   "label": "normal",
+   "score": 10.197504043579102
+  },
+  {
+   "image": "cashew/Data/Images/Normal/117.JPG",
+   "label": "normal",
+   "score": 6.029378414154053
+  },
+  {
+   "image": "cashew/Data/Images/Normal/123.JPG",
+   "label": "normal",
+   "score": 6.071617126464844
+  },
+  {
+   "image": "cashew/Data/Images/Normal/134.JPG",
+   "label": "normal",
+   "score": 5.854752063751221
+  },
+  {
+   "image": "cashew/Data/Images/Normal/136.JPG",
+   "label": "normal",
+   "score": 7.070376396179199
+  },
+  {
+   "image": "cashew/Data/Images/Normal/137.JPG",
+   "label": "normal",
+   "score": 6.2855682373046875
+  },
+  {
+   "image": "cashew/Data/Images/Normal/140.JPG",
+   "label": "normal",
+   "score": 5.689340114593506
+  },
+  {
+   "image": "cashew/Data/Images/Normal/145.JPG",
+   "label": "normal",
+   "score": 6.66267728805542
+  },
+  {
+   "image": "cashew/Data/Images/Normal/150.JPG",
+   "label": "normal",
+   "score": 6.016506671905518
+  },
+  {
+   "image": "cashew/Data/Images/Normal/179.JPG",
+   "label": "normal",
+   "score": 18.59697151184082
+  },
+  {
+   "image": "cashew/Data/Images/Normal/180.JPG",
+   "label": "normal",
+   "score": 7.295759677886963
+  },
+  {
+   "image": "cashew/Data/Images/Normal/193.JPG",
+   "label": "normal",
+   "score": 6.356327056884766
+  },
+  {
+   "image": "cashew/Data/Images/Normal/202.JPG",
+   "label": "normal",
+   "score": 7.359102249145508
+  },
+  {
+   "image": "cashew/Data/Images/Normal/203.JPG",
+   "label": "normal",
+   "score": 8.296260833740234
+  },
+  {
+   "image": "cashew/Data/Images/Normal/205.JPG",
+   "label": "normal",
+   "score": 8.123298645019531
+  },
+  {
+   "image": "cashew/Data/Images/Normal/207.JPG",
+   "label": "normal",
+   "score": 6.171525955200195
+  },
+  {
+   "image": "cashew/Data/Images/Normal/209.JPG",
+   "label": "normal",
+   "score": 6.6470561027526855
+  },
+  {
+   "image": "cashew/Data/Images/Normal/215.JPG",
+   "label": "normal",
+   "score": 6.962625503540039
+  },
+  {
+   "image": "cashew/Data/Images/Normal/219.JPG",
+   "label": "normal",
+   "score": 7.657063007354736
+  },
+  {
+   "image": "cashew/Data/Images/Normal/221.JPG",
+   "label": "normal",
+   "score": 8.31856918334961
+  },
+  {
+   "image": "cashew/Data/Images/Normal/225.JPG",
+   "label": "normal",
+   "score": 6.140628337860107
+  },
+  {
+   "image": "cashew/Data/Images/Normal/253.JPG",
+   "label": "normal",
+   "score": 6.322661399841309
+  },
+  {
+   "image": "cashew/Data/Images/Normal/254.JPG",
+   "label": "normal",
+   "score": 6.604017734527588
+  },
+  {
+   "image": "cashew/Data/Images/Normal/266.JPG",
+   "label": "normal",
+   "score": 7.122952461242676
+  },
+  {
+   "image": "cashew/Data/Images/Normal/281.JPG",
+   "label": "normal",
+   "score": 8.033807754516602
+  },
+  {
+   "image": "cashew/Data/Images/Normal/282.JPG",
+   "label": "normal",
+   "score": 7.831377983093262
+  },
+  {
+   "image": "cashew/Data/Images/Normal/286.JPG",
+   "label": "normal",
+   "score": 6.372402191162109
+  },
+  {
+   "image": "cashew/Data/Images/Normal/293.JPG",
+   "label": "normal",
+   "score": 7.630341053009033
+  },
+  {
+   "image": "cashew/Data/Images/Normal/294.JPG",
+   "label": "normal",
+   "score": 9.22236156463623
+  },
+  {
+   "image": "cashew/Data/Images/Normal/305.JPG",
+   "label": "normal",
+   "score": 5.899704456329346
+  },
+  {
+   "image": "cashew/Data/Images/Normal/308.JPG",
+   "label": "normal",
+   "score": 6.339978218078613
+  },
+  {
+   "image": "cashew/Data/Images/Normal/314.JPG",
+   "label": "normal",
+   "score": 6.418739318847656
+  },
+  {
+   "image": "cashew/Data/Images/Normal/319.JPG",
+   "label": "normal",
+   "score": 6.845069408416748
+  },
+  {
+   "image": "cashew/Data/Images/Normal/321.JPG",
+   "label": "normal",
+   "score": 7.9806084632873535
+  },
+  {
+   "image": "cashew/Data/Images/Normal/337.JPG",
+   "label": "normal",
+   "score": 5.87712287902832
+  },
+  {
+   "image": "cashew/Data/Images/Normal/359.JPG",
+   "label": "normal",
+   "score": 7.3455810546875
+  },
+  {
+   "image": "cashew/Data/Images/Normal/366.JPG",
+   "label": "normal",
+   "score": 9.28665542602539
+  },
+  {
+   "image": "cashew/Data/Images/Normal/369.JPG",
+   "label": "normal",
+   "score": 6.79387092590332
+  },
+  {
+   "image": "cashew/Data/Images/Normal/383.JPG",
+   "label": "normal",
+   "score": 6.8937249183654785
+  },
+  {
+   "image": "cashew/Data/Images/Normal/385.JPG",
+   "label": "normal",
+   "score": 6.06351375579834
+  },
+  {
+   "image": "cashew/Data/Images/Normal/406.JPG",
+   "label": "normal",
+   "score": 7.358055114746094
+  },
+  {
+   "image": "cashew/Data/Images/Normal/407.JPG",
+   "label": "normal",
+   "score": 6.73657751083374
+  },
+  {
+   "image": "cashew/Data/Images/Normal/437.JPG",
+   "label": "normal",
+   "score": 9.305440902709961
+  },
+  {
+   "image": "cashew/Data/Images/Normal/439.JPG",
+   "label": "normal",
+   "score": 7.159452438354492
+  },
+  {
+   "image": "cashew/Data/Images/Normal/449.JPG",
+   "label": "normal",
+   "score": 7.1484246253967285
+  },
+  {
+   "image": "cashew/Data/Images/Normal/457.JPG",
+   "label": "normal",
+   "score": 6.350270748138428
+  },
+  {
+   "image": "cashew/Data/Images/Normal/460.JPG",
+   "label": "normal",
+   "score": 6.263214111328125
+  },
+  {
+   "image": "cashew/Data/Images/Normal/468.JPG",
+   "label": "normal",
+   "score": 7.7777180671691895
+  },
+  {
+   "image": "cashew/Data/Images/Normal/472.JPG",
+   "label": "normal",
+   "score": 6.824199676513672
+  },
+  {
+   "image": "cashew/Data/Images/Normal/473.JPG",
+   "label": "normal",
+   "score": 7.609653949737549
+  },
+  {
+   "image": "cashew/Data/Images/Normal/475.JPG",
+   "label": "normal",
+   "score": 5.966614723205566
+  },
+  {
+   "image": "cashew/Data/Images/Normal/479.JPG",
+   "label": "normal",
+   "score": 7.194751739501953
+  },
+  {
+   "image": "cashew/Data/Images/Normal/495.JPG",
+   "label": "normal",
+   "score": 6.94364070892334
+  }
+ ]
+}
