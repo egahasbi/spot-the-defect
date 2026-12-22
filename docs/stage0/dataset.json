@@ -1,0 +1,104 @@
+{
+  "seed": 0,
+  "phone_width_px": 360,
+  "model_size_px": 224,
+  "tiny_below_px": 5,
+  "categories": {
+    "candle": {
+      "normal": 1000,
+      "anomaly": 100,
+      "median_diameter_phone_px": 15.2,
+      "tiny_share_phone": 0.17,
+      "median_diameter_model_px": 9.9,
+      "tiny_share_model": 0.2
+    },
+    "capsules": {
+      "normal": 602,
+      "anomaly": 100,
+      "median_diameter_phone_px": 12.8,
+      "tiny_share_phone": 0.14,
+      "median_diameter_model_px": 9.8,
+      "tiny_share_model": 0.2
+    },
+    "cashew": {
+      "normal": 500,
+      "anomaly": 100,
+      "median_diameter_phone_px": 15.0,
+      "tiny_share_phone": 0.07,
+      "median_diameter_model_px": 9.7,
+      "tiny_share_model": 0.2
+    },
+    "chewinggum": {
+      "normal": 503,
+      "anomaly": 100,
+      "median_diameter_phone_px": 27.1,
+      "tiny_share_phone": 0.0,
+      "median_diameter_model_px": 18.5,
+      "tiny_share_model": 0.02
+    },
+    "fryum": {
+      "normal": 500,
+      "anomaly": 100,
+      "median_diameter_phone_px": 15.3,
+      "tiny_share_phone": 0.16,
+      "median_diameter_model_px": 11.7,
+      "tiny_share_model": 0.25
+    },
+    "macaroni1": {
+      "normal": 1000,
+      "anomaly": 100,
+      "median_diameter_phone_px": 7.6,
+      "tiny_share_phone": 0.16,
+      "median_diameter_model_px": 5.8,
+      "tiny_share_model": 0.34
+    },
+    "macaroni2": {
+      "normal": 1000,
+      "anomaly": 100,
+      "median_diameter_phone_px": 7.2,
+      "tiny_share_phone": 0.18,
+      "median_diameter_model_px": 5.5,
+      "tiny_share_model": 0.41
+    },
+    "pcb1": {
+      "normal": 1004,
+      "anomaly": 100,
+      "median_diameter_phone_px": 15.8,
+      "tiny_share_phone": 0.0,
+      "median_diameter_model_px": 11.3,
+      "tiny_share_model": 0.0
+    },
+    "pcb2": {
+      "normal": 1001,
+      "anomaly": 100,
+      "median_diameter_phone_px": 18.3,
+      "tiny_share_phone": 0.0,
+      "median_diameter_model_px": 13.0,
+      "tiny_share_model": 0.0
+    },
+    "pcb3": {
+      "normal": 1006,
+      "anomaly": 100,
+      "median_diameter_phone_px": 15.5,
+      "tiny_share_phone": 0.0,
+      "median_diameter_model_px": 12.3,
+      "tiny_share_model": 0.0
+    },
+    "pcb4": {
+      "normal": 1005,
+      "anomaly": 100,
+      "median_diameter_phone_px": 35.3,
+      "tiny_share_phone": 0.0,
+      "median_diameter_model_px": 24.4,
+      "tiny_share_model": 0.0
+    },
+    "pipe_fryum": {
+      "normal": 500,
+      "anomaly": 100,
+      "median_diameter_phone_px": 15.4,
+      "tiny_share_phone": 0.01,
+      "median_diameter_model_px": 10.2,
+      "tiny_share_model": 0.12
+    }
+  }
+}
