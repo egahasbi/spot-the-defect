@@ -1,4 +1,4 @@
-"""Write the measured tables into docs/RESULTS.md from the JSON files in docs/stage0/.
+"""Write the measured tables into docs/RESULTS.md from the JSON files in docs/stage0 and stage1.
 
 Each table replaces the text between <!-- name:start --> and <!-- name:end -->.
 """
@@ -10,6 +10,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 RESULTS = ROOT / "docs" / "RESULTS.md"
 STAGE0 = ROOT / "docs" / "stage0"
+STAGE1 = ROOT / "docs" / "stage1"
+CROPS = ROOT / "inspector" / "crops.json"
 MB = 1_000_000
 BUDGET_MB = 30
 BUDGET_MS = 1000
@@ -110,12 +112,89 @@ def environment_list(runs: dict[str, dict]) -> str:
     return "\n".join(f"- {key}: {value}" for key, value in items.items())
 
 
+def accuracy_table(split: str) -> str:
+    order = ["baseline", "padim-small", "padim-full", "patchcore-1pct"]
+    results = [
+        json.loads(path.read_text(encoding="utf-8")) for path in (STAGE1 / split).glob("*/*.json")
+    ]
+    results.sort(key=lambda r: (r["category"] != "pcb1", r["category"], order.index(r["model"])))
+
+    def interval(r: dict, key: str) -> str:
+        low, high = r[key]
+        return f"{low:.2f}-{high:.2f}"
+
+    def share(r: dict, count: str, total: str, key: str) -> str:
+        return f"{r[count]}/{r[total]} ({interval(r, key)})"
+
+    rows = [
+        [
+            r["category"],
+            r["model"],
+            f"{r['auroc']:.3f} ({interval(r, 'auroc_ci')})",
+            f"{r['aupro']:.3f} ({interval(r, 'aupro_ci')})",
+            share(r, "caught", "defective", "caught_ci"),
+            share(r, "false_alarms", "good", "false_alarm_ci"),
+            f"{r['data_bytes'] / MB:.1f}",
+        ]
+        for r in results
+    ]
+    return table(
+        [
+            "Category",
+            "Model",
+            "Image AUROC",
+            "AUPRO",
+            "Defects caught",
+            "False alarms",
+            "Model data (MB)",
+        ],
+        rows,
+    )
+
+
+def split_table() -> str:
+    crops = json.loads(CROPS.read_text(encoding="utf-8"))
+    rows = []
+    for category, crop in crops.items():
+        path = ROOT / "inspector" / "splits" / f"{category}.csv"
+        lines = [line.split(",", 2) for line in path.read_text(encoding="utf-8").splitlines()[1:]]
+        counts = []
+        for split in ("train", "validation", "dev", "test"):
+            labels = [label for _, name, label in lines if name == split]
+            good = labels.count("normal")
+            counts.append(f"{good} + {len(labels) - good}")
+        left, top, right, bottom = crop["box"]
+        rows.append(
+            [
+                category,
+                *counts,
+                f"{right - left} x {bottom - top} of {' x '.join(map(str, crop['photo_size']))}",
+                f"{crop['worst_cut_share']:.1%}",
+            ]
+        )
+    return table(
+        [
+            "Category",
+            "Train",
+            "Validation",
+            "Development",
+            "Test",
+            "Crop (px)",
+            "Most a product sticks out",
+        ],
+        rows,
+    )
+
+
 def main() -> None:
     runs = load_runs()
     sections = {
         "defects": defect_table(),
         "environment": environment_list(runs),
         "speed": speed_table(runs),
+        "splits": split_table(),
+        "dev": accuracy_table("dev"),
+        "test": accuracy_table("test"),
     }
     text = RESULTS.read_text(encoding="utf-8")
     for name, body in sections.items():
