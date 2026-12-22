@@ -8,11 +8,14 @@ __pycache__/
 .ruff_cache/
 .mypy_cache/
 .pytest_cache/
+.coverage
+htmlcov/
 
 # Web
 node_modules/
 dist/
 test-results/
+playwright-report/
 
 # Models, checkpoints, logs
 *.onnx
@@ -24,4 +27,16 @@ test-results/
 *.log
 models/
 results/
-web/public/
+web/public/models/
+
+# Private notes
+PROMPT.md
+docs/CATATAN.md
+
+# Local settings, secrets and OS files
+.claude/
+.env
+.env.*
+.vscode/
+.DS_Store
+Thumbs.db
