@@ -1,0 +1,50 @@
+{
+  "pcb1": {
+    "photo_size": [
+      1404,
+      1070
+    ],
+    "box": [
+      83,
+      0,
+      1249,
+      1070
+    ],
+    "margin": 0.04,
+    "photos_with_product_cut_over_2pct": 0,
+    "worst_cut_share": 0.0,
+    "defect_pixels_outside_share": 0.0
+  },
+  "cashew": {
+    "photo_size": [
+      1274,
+      1176
+    ],
+    "box": [
+      193,
+      62,
+      1252,
+      1121
+    ],
+    "margin": 0.12,
+    "photos_with_product_cut_over_2pct": 0,
+    "worst_cut_share": 0.016,
+    "defect_pixels_outside_share": 0.0001
+  },
+  "chewinggum": {
+    "photo_size": [
+      1342,
+      1118
+    ],
+    "box": [
+      167,
+      110,
+      1175,
+      1118
+    ],
+    "margin": 0.04,
+    "photos_with_product_cut_over_2pct": 0,
+    "worst_cut_share": 0.0,
+    "defect_pixels_outside_share": 0.0
+  }
+}

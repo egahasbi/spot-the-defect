@@ -1,0 +1,601 @@
+image,split,label
+cashew/Data/Images/Anomaly/000.JPG,dev,"burnt,corner or edge breakage"
+cashew/Data/Images/Anomaly/001.JPG,dev,burnt
+cashew/Data/Images/Anomaly/002.JPG,test,"burnt,corner or edge breakage"
+cashew/Data/Images/Anomaly/003.JPG,dev,burnt
+cashew/Data/Images/Anomaly/004.JPG,test,burnt
+cashew/Data/Images/Anomaly/005.JPG,test,burnt
+cashew/Data/Images/Anomaly/006.JPG,dev,burnt
+cashew/Data/Images/Anomaly/007.JPG,dev,burnt
+cashew/Data/Images/Anomaly/008.JPG,test,burnt
+cashew/Data/Images/Anomaly/009.JPG,dev,"burnt,different colour spot"
+cashew/Data/Images/Anomaly/010.JPG,dev,burnt
+cashew/Data/Images/Anomaly/011.JPG,test,burnt
+cashew/Data/Images/Anomaly/012.JPG,dev,corner or edge breakage
+cashew/Data/Images/Anomaly/013.JPG,dev,corner or edge breakage
+cashew/Data/Images/Anomaly/014.JPG,dev,corner or edge breakage
+cashew/Data/Images/Anomaly/015.JPG,dev,corner or edge breakage
+cashew/Data/Images/Anomaly/016.JPG,test,corner or edge breakage
+cashew/Data/Images/Anomaly/017.JPG,test,corner or edge breakage
+cashew/Data/Images/Anomaly/018.JPG,test,corner or edge breakage
+cashew/Data/Images/Anomaly/019.JPG,test,corner or edge breakage
+cashew/Data/Images/Anomaly/020.JPG,test,corner or edge breakage
+cashew/Data/Images/Anomaly/021.JPG,test,corner or edge breakage
+cashew/Data/Images/Anomaly/022.JPG,test,corner or edge breakage
+cashew/Data/Images/Anomaly/023.JPG,dev,corner or edge breakage
+cashew/Data/Images/Anomaly/024.JPG,dev,corner or edge breakage
+cashew/Data/Images/Anomaly/025.JPG,test,different colour spot
+cashew/Data/Images/Anomaly/026.JPG,dev,different colour spot
+cashew/Data/Images/Anomaly/027.JPG,dev,different colour spot
+cashew/Data/Images/Anomaly/028.JPG,test,different colour spot
+cashew/Data/Images/Anomaly/029.JPG,test,different colour spot
+cashew/Data/Images/Anomaly/030.JPG,dev,different colour spot
+cashew/Data/Images/Anomaly/031.JPG,dev,different colour spot
+cashew/Data/Images/Anomaly/032.JPG,dev,middle breakage
+cashew/Data/Images/Anomaly/033.JPG,dev,middle breakage
+cashew/Data/Images/Anomaly/034.JPG,test,middle breakage
+cashew/Data/Images/Anomaly/035.JPG,dev,middle breakage
+cashew/Data/Images/Anomaly/036.JPG,test,middle breakage
+cashew/Data/Images/Anomaly/037.JPG,dev,"middle breakage,small holes"
+cashew/Data/Images/Anomaly/038.JPG,test,small holes
+cashew/Data/Images/Anomaly/039.JPG,test,small holes
+cashew/Data/Images/Anomaly/040.JPG,test,small holes
+cashew/Data/Images/Anomaly/041.JPG,test,middle breakage
+cashew/Data/Images/Anomaly/042.JPG,test,"middle breakage,same colour spot"
+cashew/Data/Images/Anomaly/043.JPG,dev,small holes
+cashew/Data/Images/Anomaly/044.JPG,dev,same colour spot
+cashew/Data/Images/Anomaly/045.JPG,dev,same colour spot
+cashew/Data/Images/Anomaly/046.JPG,test,"different colour spot,same colour spot"
+cashew/Data/Images/Anomaly/047.JPG,test,same colour spot
+cashew/Data/Images/Anomaly/048.JPG,dev,corner or edge breakage
+cashew/Data/Images/Anomaly/049.JPG,dev,same colour spot
+cashew/Data/Images/Anomaly/050.JPG,test,same colour spot
+cashew/Data/Images/Anomaly/051.JPG,test,same colour spot
+cashew/Data/Images/Anomaly/052.JPG,test,burnt
+cashew/Data/Images/Anomaly/053.JPG,dev,same colour spot
+cashew/Data/Images/Anomaly/054.JPG,test,same colour spot
+cashew/Data/Images/Anomaly/055.JPG,dev,"different colour spot,small holes"
+cashew/Data/Images/Anomaly/056.JPG,dev,same colour spot
+cashew/Data/Images/Anomaly/057.JPG,test,different colour spot
+cashew/Data/Images/Anomaly/058.JPG,test,"burnt,same colour spot"
+cashew/Data/Images/Anomaly/059.JPG,test,same colour spot
+cashew/Data/Images/Anomaly/060.JPG,dev,"different colour spot,same colour spot"
+cashew/Data/Images/Anomaly/061.JPG,dev,small holes
+cashew/Data/Images/Anomaly/062.JPG,dev,small holes
+cashew/Data/Images/Anomaly/063.JPG,test,small holes
+cashew/Data/Images/Anomaly/064.JPG,test,small holes
+cashew/Data/Images/Anomaly/065.JPG,test,small holes
+cashew/Data/Images/Anomaly/066.JPG,test,small holes
+cashew/Data/Images/Anomaly/067.JPG,dev,small holes
+cashew/Data/Images/Anomaly/068.JPG,test,different colour spot
+cashew/Data/Images/Anomaly/069.JPG,dev,small holes
+cashew/Data/Images/Anomaly/070.JPG,test,small holes
+cashew/Data/Images/Anomaly/071.JPG,dev,small holes
+cashew/Data/Images/Anomaly/072.JPG,test,small holes
+cashew/Data/Images/Anomaly/073.JPG,dev,small holes
+cashew/Data/Images/Anomaly/074.JPG,test,small holes
+cashew/Data/Images/Anomaly/075.JPG,dev,small holes
+cashew/Data/Images/Anomaly/076.JPG,dev,small holes
+cashew/Data/Images/Anomaly/077.JPG,dev,small holes
+cashew/Data/Images/Anomaly/078.JPG,dev,small scratches
+cashew/Data/Images/Anomaly/079.JPG,dev,small scratches
+cashew/Data/Images/Anomaly/080.JPG,test,small scratches
+cashew/Data/Images/Anomaly/081.JPG,dev,small scratches
+cashew/Data/Images/Anomaly/082.JPG,test,small scratches
+cashew/Data/Images/Anomaly/083.JPG,test,small scratches
+cashew/Data/Images/Anomaly/084.JPG,dev,small scratches
+cashew/Data/Images/Anomaly/085.JPG,dev,small scratches
+cashew/Data/Images/Anomaly/086.JPG,test,small scratches
+cashew/Data/Images/Anomaly/087.JPG,dev,small scratches
+cashew/Data/Images/Anomaly/088.JPG,test,small scratches
+cashew/Data/Images/Anomaly/089.JPG,dev,small scratches
+cashew/Data/Images/Anomaly/090.JPG,test,small scratches
+cashew/Data/Images/Anomaly/091.JPG,test,small scratches
+cashew/Data/Images/Anomaly/092.JPG,dev,"corner or edge breakage,small scratches"
+cashew/Data/Images/Anomaly/093.JPG,test,small scratches
+cashew/Data/Images/Anomaly/094.JPG,test,stuck together
+cashew/Data/Images/Anomaly/095.JPG,dev,stuck together
+cashew/Data/Images/Anomaly/096.JPG,test,stuck together
+cashew/Data/Images/Anomaly/097.JPG,dev,stuck together
+cashew/Data/Images/Anomaly/098.JPG,test,stuck together
+cashew/Data/Images/Anomaly/099.JPG,dev,stuck together
+cashew/Data/Images/Normal/000.JPG,train,normal
+cashew/Data/Images/Normal/001.JPG,train,normal
+cashew/Data/Images/Normal/002.JPG,validation,normal
+cashew/Data/Images/Normal/003.JPG,test,normal
+cashew/Data/Images/Normal/004.JPG,train,normal
+cashew/Data/Images/Normal/005.JPG,train,normal
+cashew/Data/Images/Normal/006.JPG,train,normal
+cashew/Data/Images/Normal/007.JPG,test,normal
+cashew/Data/Images/Normal/008.JPG,train,normal
+cashew/Data/Images/Normal/009.JPG,train,normal
+cashew/Data/Images/Normal/010.JPG,train,normal
+cashew/Data/Images/Normal/011.JPG,train,normal
+cashew/Data/Images/Normal/012.JPG,dev,normal
+cashew/Data/Images/Normal/013.JPG,train,normal
+cashew/Data/Images/Normal/014.JPG,test,normal
+cashew/Data/Images/Normal/015.JPG,dev,normal
+cashew/Data/Images/Normal/016.JPG,dev,normal
+cashew/Data/Images/Normal/017.JPG,dev,normal
+cashew/Data/Images/Normal/018.JPG,train,normal
+cashew/Data/Images/Normal/019.JPG,validation,normal
+cashew/Data/Images/Normal/020.JPG,train,normal
+cashew/Data/Images/Normal/021.JPG,train,normal
+cashew/Data/Images/Normal/022.JPG,train,normal
+cashew/Data/Images/Normal/023.JPG,dev,normal
+cashew/Data/Images/Normal/024.JPG,train,normal
+cashew/Data/Images/Normal/025.JPG,train,normal
+cashew/Data/Images/Normal/026.JPG,train,normal
+cashew/Data/Images/Normal/027.JPG,test,normal
+cashew/Data/Images/Normal/028.JPG,train,normal
+cashew/Data/Images/Normal/029.JPG,train,normal
+cashew/Data/Images/Normal/030.JPG,validation,normal
+cashew/Data/Images/Normal/031.JPG,train,normal
+cashew/Data/Images/Normal/032.JPG,dev,normal
+cashew/Data/Images/Normal/033.JPG,test,normal
+cashew/Data/Images/Normal/034.JPG,validation,normal
+cashew/Data/Images/Normal/035.JPG,dev,normal
+cashew/Data/Images/Normal/036.JPG,train,normal
+cashew/Data/Images/Normal/037.JPG,validation,normal
+cashew/Data/Images/Normal/038.JPG,validation,normal
+cashew/Data/Images/Normal/039.JPG,test,normal
+cashew/Data/Images/Normal/040.JPG,validation,normal
+cashew/Data/Images/Normal/041.JPG,train,normal
+cashew/Data/Images/Normal/042.JPG,train,normal
+cashew/Data/Images/Normal/043.JPG,train,normal
+cashew/Data/Images/Normal/044.JPG,train,normal
+cashew/Data/Images/Normal/045.JPG,train,normal
+cashew/Data/Images/Normal/046.JPG,train,normal
+cashew/Data/Images/Normal/047.JPG,test,normal
+cashew/Data/Images/Normal/048.JPG,train,normal
+cashew/Data/Images/Normal/049.JPG,train,normal
+cashew/Data/Images/Normal/050.JPG,train,normal
+cashew/Data/Images/Normal/051.JPG,validation,normal
+cashew/Data/Images/Normal/052.JPG,train,normal
+cashew/Data/Images/Normal/053.JPG,dev,normal
+cashew/Data/Images/Normal/054.JPG,train,normal
+cashew/Data/Images/Normal/055.JPG,train,normal
+cashew/Data/Images/Normal/056.JPG,dev,normal
+cashew/Data/Images/Normal/057.JPG,train,normal
+cashew/Data/Images/Normal/058.JPG,train,normal
+cashew/Data/Images/Normal/059.JPG,train,normal
+cashew/Data/Images/Normal/060.JPG,dev,normal
+cashew/Data/Images/Normal/061.JPG,train,normal
+cashew/Data/Images/Normal/062.JPG,train,normal
+cashew/Data/Images/Normal/063.JPG,test,normal
+cashew/Data/Images/Normal/064.JPG,validation,normal
+cashew/Data/Images/Normal/065.JPG,train,normal
+cashew/Data/Images/Normal/066.JPG,train,normal
+cashew/Data/Images/Normal/067.JPG,validation,normal
+cashew/Data/Images/Normal/068.JPG,train,normal
+cashew/Data/Images/Normal/069.JPG,test,normal
+cashew/Data/Images/Normal/070.JPG,test,normal
+cashew/Data/Images/Normal/071.JPG,train,normal
+cashew/Data/Images/Normal/072.JPG,train,normal
+cashew/Data/Images/Normal/073.JPG,test,normal
+cashew/Data/Images/Normal/074.JPG,train,normal
+cashew/Data/Images/Normal/075.JPG,dev,normal
+cashew/Data/Images/Normal/076.JPG,train,normal
+cashew/Data/Images/Normal/077.JPG,validation,normal
+cashew/Data/Images/Normal/078.JPG,train,normal
+cashew/Data/Images/Normal/079.JPG,validation,normal
+cashew/Data/Images/Normal/080.JPG,dev,normal
+cashew/Data/Images/Normal/081.JPG,train,normal
+cashew/Data/Images/Normal/082.JPG,train,normal
+cashew/Data/Images/Normal/083.JPG,dev,normal
+cashew/Data/Images/Normal/084.JPG,train,normal
+cashew/Data/Images/Normal/085.JPG,train,normal
+cashew/Data/Images/Normal/086.JPG,dev,normal
+cashew/Data/Images/Normal/087.JPG,train,normal
+cashew/Data/Images/Normal/088.JPG,validation,normal
+cashew/Data/Images/Normal/089.JPG,train,normal
+cashew/Data/Images/Normal/090.JPG,dev,normal
+cashew/Data/Images/Normal/091.JPG,train,normal
+cashew/Data/Images/Normal/092.JPG,train,normal
+cashew/Data/Images/Normal/093.JPG,validation,normal
+cashew/Data/Images/Normal/094.JPG,train,normal
+cashew/Data/Images/Normal/095.JPG,train,normal
+cashew/Data/Images/Normal/096.JPG,test,normal
+cashew/Data/Images/Normal/097.JPG,train,normal
+cashew/Data/Images/Normal/098.JPG,train,normal
+cashew/Data/Images/Normal/099.JPG,test,normal
+cashew/Data/Images/Normal/100.JPG,test,normal
+cashew/Data/Images/Normal/101.JPG,dev,normal
+cashew/Data/Images/Normal/102.JPG,train,normal
+cashew/Data/Images/Normal/103.JPG,train,normal
+cashew/Data/Images/Normal/104.JPG,train,normal
+cashew/Data/Images/Normal/105.JPG,test,normal
+cashew/Data/Images/Normal/106.JPG,test,normal
+cashew/Data/Images/Normal/107.JPG,train,normal
+cashew/Data/Images/Normal/108.JPG,train,normal
+cashew/Data/Images/Normal/109.JPG,train,normal
+cashew/Data/Images/Normal/110.JPG,dev,normal
+cashew/Data/Images/Normal/111.JPG,train,normal
+cashew/Data/Images/Normal/112.JPG,dev,normal
+cashew/Data/Images/Normal/113.JPG,train,normal
+cashew/Data/Images/Normal/114.JPG,validation,normal
+cashew/Data/Images/Normal/115.JPG,validation,normal
+cashew/Data/Images/Normal/116.JPG,test,normal
+cashew/Data/Images/Normal/117.JPG,dev,normal
+cashew/Data/Images/Normal/118.JPG,test,normal
+cashew/Data/Images/Normal/119.JPG,validation,normal
+cashew/Data/Images/Normal/120.JPG,validation,normal
+cashew/Data/Images/Normal/121.JPG,train,normal
+cashew/Data/Images/Normal/122.JPG,train,normal
+cashew/Data/Images/Normal/123.JPG,dev,normal
+cashew/Data/Images/Normal/124.JPG,test,normal
+cashew/Data/Images/Normal/125.JPG,train,normal
+cashew/Data/Images/Normal/126.JPG,train,normal
+cashew/Data/Images/Normal/127.JPG,train,normal
+cashew/Data/Images/Normal/128.JPG,train,normal
+cashew/Data/Images/Normal/129.JPG,train,normal
+cashew/Data/Images/Normal/130.JPG,train,normal
+cashew/Data/Images/Normal/131.JPG,train,normal
+cashew/Data/Images/Normal/132.JPG,train,normal
+cashew/Data/Images/Normal/133.JPG,test,normal
+cashew/Data/Images/Normal/134.JPG,dev,normal
+cashew/Data/Images/Normal/135.JPG,validation,normal
+cashew/Data/Images/Normal/136.JPG,dev,normal
+cashew/Data/Images/Normal/137.JPG,dev,normal
+cashew/Data/Images/Normal/138.JPG,train,normal
+cashew/Data/Images/Normal/139.JPG,train,normal
+cashew/Data/Images/Normal/140.JPG,dev,normal
+cashew/Data/Images/Normal/141.JPG,train,normal
+cashew/Data/Images/Normal/142.JPG,test,normal
+cashew/Data/Images/Normal/143.JPG,test,normal
+cashew/Data/Images/Normal/144.JPG,validation,normal
+cashew/Data/Images/Normal/145.JPG,dev,normal
+cashew/Data/Images/Normal/146.JPG,validation,normal
+cashew/Data/Images/Normal/147.JPG,train,normal
+cashew/Data/Images/Normal/148.JPG,train,normal
+cashew/Data/Images/Normal/149.JPG,train,normal
+cashew/Data/Images/Normal/150.JPG,dev,normal
+cashew/Data/Images/Normal/151.JPG,train,normal
+cashew/Data/Images/Normal/152.JPG,train,normal
+cashew/Data/Images/Normal/153.JPG,train,normal
+cashew/Data/Images/Normal/154.JPG,train,normal
+cashew/Data/Images/Normal/155.JPG,train,normal
+cashew/Data/Images/Normal/156.JPG,train,normal
+cashew/Data/Images/Normal/157.JPG,train,normal
+cashew/Data/Images/Normal/158.JPG,train,normal
+cashew/Data/Images/Normal/159.JPG,train,normal
+cashew/Data/Images/Normal/160.JPG,train,normal
+cashew/Data/Images/Normal/161.JPG,train,normal
+cashew/Data/Images/Normal/162.JPG,test,normal
+cashew/Data/Images/Normal/163.JPG,test,normal
+cashew/Data/Images/Normal/164.JPG,test,normal
+cashew/Data/Images/Normal/165.JPG,train,normal
+cashew/Data/Images/Normal/166.JPG,train,normal
+cashew/Data/Images/Normal/167.JPG,train,normal
+cashew/Data/Images/Normal/168.JPG,train,normal
+cashew/Data/Images/Normal/169.JPG,test,normal
+cashew/Data/Images/Normal/170.JPG,validation,normal
+cashew/Data/Images/Normal/171.JPG,train,normal
+cashew/Data/Images/Normal/172.JPG,validation,normal
+cashew/Data/Images/Normal/173.JPG,validation,normal
+cashew/Data/Images/Normal/174.JPG,train,normal
+cashew/Data/Images/Normal/175.JPG,validation,normal
+cashew/Data/Images/Normal/176.JPG,test,normal
+cashew/Data/Images/Normal/177.JPG,test,normal
+cashew/Data/Images/Normal/178.JPG,train,normal
+cashew/Data/Images/Normal/179.JPG,dev,normal
+cashew/Data/Images/Normal/180.JPG,dev,normal
+cashew/Data/Images/Normal/181.JPG,test,normal
+cashew/Data/Images/Normal/182.JPG,train,normal
+cashew/Data/Images/Normal/183.JPG,train,normal
+cashew/Data/Images/Normal/184.JPG,train,normal
+cashew/Data/Images/Normal/185.JPG,train,normal
+cashew/Data/Images/Normal/186.JPG,test,normal
+cashew/Data/Images/Normal/187.JPG,validation,normal
+cashew/Data/Images/Normal/188.JPG,validation,normal
+cashew/Data/Images/Normal/189.JPG,train,normal
+cashew/Data/Images/Normal/190.JPG,test,normal
+cashew/Data/Images/Normal/191.JPG,train,normal
+cashew/Data/Images/Normal/192.JPG,train,normal
+cashew/Data/Images/Normal/193.JPG,dev,normal
+cashew/Data/Images/Normal/194.JPG,train,normal
+cashew/Data/Images/Normal/195.JPG,train,normal
+cashew/Data/Images/Normal/196.JPG,test,normal
+cashew/Data/Images/Normal/197.JPG,test,normal
+cashew/Data/Images/Normal/198.JPG,train,normal
+cashew/Data/Images/Normal/199.JPG,train,normal
+cashew/Data/Images/Normal/200.JPG,validation,normal
+cashew/Data/Images/Normal/201.JPG,train,normal
+cashew/Data/Images/Normal/202.JPG,dev,normal
+cashew/Data/Images/Normal/203.JPG,dev,normal
+cashew/Data/Images/Normal/204.JPG,train,normal
+cashew/Data/Images/Normal/205.JPG,dev,normal
+cashew/Data/Images/Normal/206.JPG,train,normal
+cashew/Data/Images/Normal/207.JPG,dev,normal
+cashew/Data/Images/Normal/208.JPG,test,normal
+cashew/Data/Images/Normal/209.JPG,dev,normal
+cashew/Data/Images/Normal/210.JPG,train,normal
+cashew/Data/Images/Normal/211.JPG,validation,normal
+cashew/Data/Images/Normal/212.JPG,train,normal
+cashew/Data/Images/Normal/213.JPG,train,normal
+cashew/Data/Images/Normal/214.JPG,train,normal
+cashew/Data/Images/Normal/215.JPG,dev,normal
+cashew/Data/Images/Normal/216.JPG,train,normal
+cashew/Data/Images/Normal/217.JPG,train,normal
+cashew/Data/Images/Normal/218.JPG,test,normal
+cashew/Data/Images/Normal/219.JPG,dev,normal
+cashew/Data/Images/Normal/220.JPG,train,normal
+cashew/Data/Images/Normal/221.JPG,dev,normal
+cashew/Data/Images/Normal/222.JPG,test,normal
+cashew/Data/Images/Normal/223.JPG,validation,normal
+cashew/Data/Images/Normal/224.JPG,train,normal
+cashew/Data/Images/Normal/225.JPG,dev,normal
+cashew/Data/Images/Normal/226.JPG,train,normal
+cashew/Data/Images/Normal/227.JPG,train,normal
+cashew/Data/Images/Normal/228.JPG,train,normal
+cashew/Data/Images/Normal/229.JPG,train,normal
+cashew/Data/Images/Normal/230.JPG,train,normal
+cashew/Data/Images/Normal/231.JPG,train,normal
+cashew/Data/Images/Normal/232.JPG,train,normal
+cashew/Data/Images/Normal/233.JPG,train,normal
+cashew/Data/Images/Normal/234.JPG,validation,normal
+cashew/Data/Images/Normal/235.JPG,train,normal
+cashew/Data/Images/Normal/236.JPG,train,normal
+cashew/Data/Images/Normal/237.JPG,train,normal
+cashew/Data/Images/Normal/238.JPG,train,normal
+cashew/Data/Images/Normal/239.JPG,train,normal
+cashew/Data/Images/Normal/240.JPG,train,normal
+cashew/Data/Images/Normal/241.JPG,train,normal
+cashew/Data/Images/Normal/242.JPG,train,normal
+cashew/Data/Images/Normal/243.JPG,train,normal
+cashew/Data/Images/Normal/244.JPG,train,normal
+cashew/Data/Images/Normal/245.JPG,train,normal
+cashew/Data/Images/Normal/246.JPG,train,normal
+cashew/Data/Images/Normal/247.JPG,test,normal
+cashew/Data/Images/Normal/248.JPG,train,normal
+cashew/Data/Images/Normal/249.JPG,train,normal
+cashew/Data/Images/Normal/250.JPG,train,normal
+cashew/Data/Images/Normal/251.JPG,train,normal
+cashew/Data/Images/Normal/252.JPG,test,normal
+cashew/Data/Images/Normal/253.JPG,dev,normal
+cashew/Data/Images/Normal/254.JPG,dev,normal
+cashew/Data/Images/Normal/255.JPG,train,normal
+cashew/Data/Images/Normal/256.JPG,train,normal
+cashew/Data/Images/Normal/257.JPG,validation,normal
+cashew/Data/Images/Normal/258.JPG,train,normal
+cashew/Data/Images/Normal/259.JPG,train,normal
+cashew/Data/Images/Normal/260.JPG,validation,normal
+cashew/Data/Images/Normal/261.JPG,train,normal
+cashew/Data/Images/Normal/262.JPG,train,normal
+cashew/Data/Images/Normal/263.JPG,train,normal
+cashew/Data/Images/Normal/264.JPG,test,normal
+cashew/Data/Images/Normal/265.JPG,train,normal
+cashew/Data/Images/Normal/266.JPG,dev,normal
+cashew/Data/Images/Normal/267.JPG,validation,normal
+cashew/Data/Images/Normal/268.JPG,validation,normal
+cashew/Data/Images/Normal/269.JPG,train,normal
+cashew/Data/Images/Normal/270.JPG,train,normal
+cashew/Data/Images/Normal/271.JPG,train,normal
+cashew/Data/Images/Normal/272.JPG,test,normal
+cashew/Data/Images/Normal/273.JPG,validation,normal
+cashew/Data/Images/Normal/274.JPG,train,normal
+cashew/Data/Images/Normal/275.JPG,train,normal
+cashew/Data/Images/Normal/276.JPG,train,normal
+cashew/Data/Images/Normal/277.JPG,train,normal
+cashew/Data/Images/Normal/278.JPG,train,normal
+cashew/Data/Images/Normal/279.JPG,train,normal
+cashew/Data/Images/Normal/280.JPG,train,normal
+cashew/Data/Images/Normal/281.JPG,dev,normal
+cashew/Data/Images/Normal/282.JPG,dev,normal
+cashew/Data/Images/Normal/283.JPG,train,normal
+cashew/Data/Images/Normal/284.JPG,train,normal
+cashew/Data/Images/Normal/285.JPG,train,normal
+cashew/Data/Images/Normal/286.JPG,dev,normal
+cashew/Data/Images/Normal/287.JPG,train,normal
+cashew/Data/Images/Normal/288.JPG,train,normal
+cashew/Data/Images/Normal/289.JPG,train,normal
+cashew/Data/Images/Normal/290.JPG,train,normal
+cashew/Data/Images/Normal/291.JPG,train,normal
+cashew/Data/Images/Normal/292.JPG,train,normal
+cashew/Data/Images/Normal/293.JPG,dev,normal
+cashew/Data/Images/Normal/294.JPG,dev,normal
+cashew/Data/Images/Normal/295.JPG,train,normal
+cashew/Data/Images/Normal/296.JPG,train,normal
+cashew/Data/Images/Normal/297.JPG,test,normal
+cashew/Data/Images/Normal/298.JPG,train,normal
+cashew/Data/Images/Normal/299.JPG,validation,normal
+cashew/Data/Images/Normal/300.JPG,train,normal
+cashew/Data/Images/Normal/301.JPG,train,normal
+cashew/Data/Images/Normal/302.JPG,train,normal
+cashew/Data/Images/Normal/303.JPG,train,normal
+cashew/Data/Images/Normal/304.JPG,test,normal
+cashew/Data/Images/Normal/305.JPG,dev,normal
+cashew/Data/Images/Normal/306.JPG,train,normal
+cashew/Data/Images/Normal/307.JPG,validation,normal
+cashew/Data/Images/Normal/308.JPG,dev,normal
+cashew/Data/Images/Normal/309.JPG,train,normal
+cashew/Data/Images/Normal/310.JPG,train,normal
+cashew/Data/Images/Normal/311.JPG,train,normal
+cashew/Data/Images/Normal/312.JPG,train,normal
+cashew/Data/Images/Normal/313.JPG,test,normal
+cashew/Data/Images/Normal/314.JPG,dev,normal
+cashew/Data/Images/Normal/315.JPG,validation,normal
+cashew/Data/Images/Normal/316.JPG,train,normal
+cashew/Data/Images/Normal/317.JPG,train,normal
+cashew/Data/Images/Normal/318.JPG,test,normal
+cashew/Data/Images/Normal/319.JPG,dev,normal
+cashew/Data/Images/Normal/320.JPG,train,normal
+cashew/Data/Images/Normal/321.JPG,dev,normal
+cashew/Data/Images/Normal/322.JPG,test,normal
+cashew/Data/Images/Normal/323.JPG,train,normal
+cashew/Data/Images/Normal/324.JPG,train,normal
+cashew/Data/Images/Normal/325.JPG,train,normal
+cashew/Data/Images/Normal/326.JPG,validation,normal
+cashew/Data/Images/Normal/327.JPG,train,normal
+cashew/Data/Images/Normal/328.JPG,validation,normal
+cashew/Data/Images/Normal/329.JPG,train,normal
+cashew/Data/Images/Normal/330.JPG,train,normal
+cashew/Data/Images/Normal/331.JPG,train,normal
+cashew/Data/Images/Normal/332.JPG,validation,normal
+cashew/Data/Images/Normal/333.JPG,test,normal
+cashew/Data/Images/Normal/334.JPG,test,normal
+cashew/Data/Images/Normal/335.JPG,test,normal
+cashew/Data/Images/Normal/336.JPG,train,normal
+cashew/Data/Images/Normal/337.JPG,dev,normal
+cashew/Data/Images/Normal/338.JPG,train,normal
+cashew/Data/Images/Normal/339.JPG,validation,normal
+cashew/Data/Images/Normal/340.JPG,validation,normal
+cashew/Data/Images/Normal/341.JPG,test,normal
+cashew/Data/Images/Normal/342.JPG,train,normal
+cashew/Data/Images/Normal/343.JPG,validation,normal
+cashew/Data/Images/Normal/344.JPG,train,normal
+cashew/Data/Images/Normal/345.JPG,test,normal
+cashew/Data/Images/Normal/346.JPG,train,normal
+cashew/Data/Images/Normal/347.JPG,train,normal
+cashew/Data/Images/Normal/348.JPG,test,normal
+cashew/Data/Images/Normal/349.JPG,train,normal
+cashew/Data/Images/Normal/350.JPG,train,normal
+cashew/Data/Images/Normal/351.JPG,train,normal
+cashew/Data/Images/Normal/352.JPG,train,normal
+cashew/Data/Images/Normal/353.JPG,train,normal
+cashew/Data/Images/Normal/354.JPG,train,normal
+cashew/Data/Images/Normal/355.JPG,train,normal
+cashew/Data/Images/Normal/356.JPG,test,normal
+cashew/Data/Images/Normal/357.JPG,validation,normal
+cashew/Data/Images/Normal/358.JPG,train,normal
+cashew/Data/Images/Normal/359.JPG,dev,normal
+cashew/Data/Images/Normal/360.JPG,train,normal
+cashew/Data/Images/Normal/361.JPG,test,normal
+cashew/Data/Images/Normal/362.JPG,train,normal
+cashew/Data/Images/Normal/363.JPG,train,normal
+cashew/Data/Images/Normal/364.JPG,train,normal
+cashew/Data/Images/Normal/365.JPG,train,normal
+cashew/Data/Images/Normal/366.JPG,dev,normal
+cashew/Data/Images/Normal/367.JPG,test,normal
+cashew/Data/Images/Normal/368.JPG,train,normal
+cashew/Data/Images/Normal/369.JPG,dev,normal
+cashew/Data/Images/Normal/370.JPG,test,normal
+cashew/Data/Images/Normal/371.JPG,train,normal
+cashew/Data/Images/Normal/372.JPG,validation,normal
+cashew/Data/Images/Normal/373.JPG,validation,normal
+cashew/Data/Images/Normal/374.JPG,train,normal
+cashew/Data/Images/Normal/375.JPG,validation,normal
+cashew/Data/Images/Normal/376.JPG,train,normal
+cashew/Data/Images/Normal/377.JPG,test,normal
+cashew/Data/Images/Normal/378.JPG,train,normal
+cashew/Data/Images/Normal/379.JPG,train,normal
+cashew/Data/Images/Normal/380.JPG,train,normal
+cashew/Data/Images/Normal/381.JPG,train,normal
+cashew/Data/Images/Normal/382.JPG,test,normal
+cashew/Data/Images/Normal/383.JPG,dev,normal
+cashew/Data/Images/Normal/384.JPG,train,normal
+cashew/Data/Images/Normal/385.JPG,dev,normal
+cashew/Data/Images/Normal/386.JPG,train,normal
+cashew/Data/Images/Normal/387.JPG,train,normal
+cashew/Data/Images/Normal/388.JPG,train,normal
+cashew/Data/Images/Normal/389.JPG,train,normal
+cashew/Data/Images/Normal/390.JPG,train,normal
+cashew/Data/Images/Normal/391.JPG,validation,normal
+cashew/Data/Images/Normal/392.JPG,train,normal
+cashew/Data/Images/Normal/393.JPG,train,normal
+cashew/Data/Images/Normal/394.JPG,train,normal
+cashew/Data/Images/Normal/395.JPG,train,normal
+cashew/Data/Images/Normal/396.JPG,train,normal
+cashew/Data/Images/Normal/397.JPG,test,normal
+cashew/Data/Images/Normal/398.JPG,train,normal
+cashew/Data/Images/Normal/399.JPG,train,normal
+cashew/Data/Images/Normal/400.JPG,train,normal
+cashew/Data/Images/Normal/401.JPG,validation,normal
+cashew/Data/Images/Normal/402.JPG,train,normal
+cashew/Data/Images/Normal/403.JPG,train,normal
+cashew/Data/Images/Normal/404.JPG,test,normal
+cashew/Data/Images/Normal/405.JPG,test,normal
+cashew/Data/Images/Normal/406.JPG,dev,normal
+cashew/Data/Images/Normal/407.JPG,dev,normal
+cashew/Data/Images/Normal/408.JPG,train,normal
+cashew/Data/Images/Normal/409.JPG,validation,normal
+cashew/Data/Images/Normal/410.JPG,train,normal
+cashew/Data/Images/Normal/411.JPG,validation,normal
+cashew/Data/Images/Normal/412.JPG,train,normal
+cashew/Data/Images/Normal/413.JPG,train,normal
+cashew/Data/Images/Normal/414.JPG,test,normal
+cashew/Data/Images/Normal/415.JPG,train,normal
+cashew/Data/Images/Normal/416.JPG,train,normal
+cashew/Data/Images/Normal/417.JPG,train,normal
+cashew/Data/Images/Normal/418.JPG,train,normal
+cashew/Data/Images/Normal/419.JPG,train,normal
+cashew/Data/Images/Normal/420.JPG,train,normal
+cashew/Data/Images/Normal/421.JPG,validation,normal
+cashew/Data/Images/Normal/422.JPG,validation,normal
+cashew/Data/Images/Normal/423.JPG,train,normal
+cashew/Data/Images/Normal/424.JPG,train,normal
+cashew/Data/Images/Normal/425.JPG,validation,normal
+cashew/Data/Images/Normal/426.JPG,train,normal
+cashew/Data/Images/Normal/427.JPG,train,normal
+cashew/Data/Images/Normal/428.JPG,train,normal
+cashew/Data/Images/Normal/429.JPG,train,normal
+cashew/Data/Images/Normal/430.JPG,test,normal
+cashew/Data/Images/Normal/431.JPG,train,normal
+cashew/Data/Images/Normal/432.JPG,validation,normal
+cashew/Data/Images/Normal/433.JPG,train,normal
+cashew/Data/Images/Normal/434.JPG,train,normal
+cashew/Data/Images/Normal/435.JPG,train,normal
+cashew/Data/Images/Normal/436.JPG,train,normal
+cashew/Data/Images/Normal/437.JPG,dev,normal
+cashew/Data/Images/Normal/438.JPG,train,normal
+cashew/Data/Images/Normal/439.JPG,dev,normal
+cashew/Data/Images/Normal/440.JPG,train,normal
+cashew/Data/Images/Normal/441.JPG,train,normal
+cashew/Data/Images/Normal/442.JPG,train,normal
+cashew/Data/Images/Normal/443.JPG,train,normal
+cashew/Data/Images/Normal/444.JPG,train,normal
+cashew/Data/Images/Normal/445.JPG,train,normal
+cashew/Data/Images/Normal/446.JPG,train,normal
+cashew/Data/Images/Normal/447.JPG,train,normal
+cashew/Data/Images/Normal/448.JPG,test,normal
+cashew/Data/Images/Normal/449.JPG,dev,normal
+cashew/Data/Images/Normal/450.JPG,train,normal
+cashew/Data/Images/Normal/451.JPG,test,normal
+cashew/Data/Images/Normal/452.JPG,train,normal
+cashew/Data/Images/Normal/453.JPG,train,normal
+cashew/Data/Images/Normal/454.JPG,train,normal
+cashew/Data/Images/Normal/455.JPG,test,normal
+cashew/Data/Images/Normal/456.JPG,train,normal
+cashew/Data/Images/Normal/457.JPG,dev,normal
+cashew/Data/Images/Normal/458.JPG,train,normal
+cashew/Data/Images/Normal/459.JPG,train,normal
+cashew/Data/Images/Normal/460.JPG,dev,normal
+cashew/Data/Images/Normal/461.JPG,train,normal
+cashew/Data/Images/Normal/462.JPG,train,normal
+cashew/Data/Images/Normal/463.JPG,train,normal
+cashew/Data/Images/Normal/464.JPG,train,normal
+cashew/Data/Images/Normal/465.JPG,train,normal
+cashew/Data/Images/Normal/466.JPG,train,normal
+cashew/Data/Images/Normal/467.JPG,train,normal
+cashew/Data/Images/Normal/468.JPG,dev,normal
+cashew/Data/Images/Normal/469.JPG,train,normal
+cashew/Data/Images/Normal/470.JPG,train,normal
+cashew/Data/Images/Normal/471.JPG,train,normal
+cashew/Data/Images/Normal/472.JPG,dev,normal
+cashew/Data/Images/Normal/473.JPG,dev,normal
+cashew/Data/Images/Normal/474.JPG,train,normal
+cashew/Data/Images/Normal/475.JPG,dev,normal
+cashew/Data/Images/Normal/476.JPG,train,normal
+cashew/Data/Images/Normal/477.JPG,train,normal
+cashew/Data/Images/Normal/478.JPG,train,normal
+cashew/Data/Images/Normal/479.JPG,dev,normal
+cashew/Data/Images/Normal/480.JPG,train,normal
+cashew/Data/Images/Normal/481.JPG,train,normal
+cashew/Data/Images/Normal/482.JPG,train,normal
+cashew/Data/Images/Normal/483.JPG,train,normal
+cashew/Data/Images/Normal/484.JPG,train,normal
+cashew/Data/Images/Normal/485.JPG,train,normal
+cashew/Data/Images/Normal/486.JPG,test,normal
+cashew/Data/Images/Normal/487.JPG,train,normal
+cashew/Data/Images/Normal/488.JPG,test,normal
+cashew/Data/Images/Normal/489.JPG,train,normal
+cashew/Data/Images/Normal/490.JPG,test,normal
+cashew/Data/Images/Normal/491.JPG,train,normal
+cashew/Data/Images/Normal/492.JPG,test,normal
+cashew/Data/Images/Normal/493.JPG,train,normal
+cashew/Data/Images/Normal/494.JPG,validation,normal
+cashew/Data/Images/Normal/495.JPG,dev,normal
+cashew/Data/Images/Normal/496.JPG,train,normal
+cashew/Data/Images/Normal/497.JPG,validation,normal
+cashew/Data/Images/Normal/498.JPG,validation,normal
+cashew/Data/Images/Normal/499.JPG,test,normal
