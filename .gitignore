@@ -1,0 +1,27 @@
+# Dataset and everything derived from it locally
+data/
+
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# Web
+node_modules/
+dist/
+test-results/
+
+# Models, checkpoints, logs
+*.onnx
+*.onnx.data
+*.ort
+*.pt
+*.pth
+*.ckpt
+*.log
+models/
+results/
+web/public/
