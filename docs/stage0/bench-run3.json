@@ -1,0 +1,106 @@
+{
+  "machine": {
+    "cpu": "11th Gen Intel(R) Core(TM) i7-1185G7 @ 3.00GHz",
+    "logicalCores": 8,
+    "ramGB": 32,
+    "os": "10.0.26300",
+    "browser": "Chrome 160.0.8195.45 (headless)"
+  },
+  "settings": {
+    "loadsPerModel": 3,
+    "warmupRuns": 5,
+    "timedRunsPerLoad": 30,
+    "threads": 1,
+    "crossOriginIsolated": false,
+    "server": "vite preview on localhost (no network delay)"
+  },
+  "runtime": [
+    {
+      "file": "index-D0c8bs4Y.js",
+      "bytes": 1661,
+      "gzipBytes": 891
+    },
+    {
+      "file": "ort-wasm-simd-threaded-qh98TCA_.wasm",
+      "bytes": 14848852,
+      "gzipBytes": 3836894
+    },
+    {
+      "file": "worker-DnsHLX8T.js",
+      "bytes": 75617,
+      "gzipBytes": 24475
+    }
+  ],
+  "models": {
+    "backbone": {
+      "bytes": 11185108,
+      "gzipBytes": 10355121,
+      "createMsMedian": 1328.9,
+      "fetchMsMedian": 829.5,
+      "firstRunMsMedian": 344.3,
+      "runMsMedian": 310.4,
+      "runMsP95": 414.9,
+      "timedRuns": 90
+    },
+    "padim-full": {
+      "bytes": 137907426,
+      "gzipBytes": 107047190,
+      "createMsMedian": 1739.6,
+      "fetchMsMedian": 11814,
+      "firstRunMsMedian": 411.8,
+      "runMsMedian": 347.2,
+      "runMsP95": 420.8,
+      "timedRuns": 90
+    },
+    "padim-small": {
+      "bytes": 19209424,
+      "gzipBytes": 16241251,
+      "createMsMedian": 1097.1,
+      "fetchMsMedian": 1329.4,
+      "firstRunMsMedian": 308.6,
+      "runMsMedian": 274.6,
+      "runMsP95": 411,
+      "timedRuns": 90
+    },
+    "padim-small-fp16": {
+      "bytes": 15289471,
+      "gzipBytes": 14125973,
+      "createMsMedian": 713.8,
+      "fetchMsMedian": 662.8,
+      "firstRunMsMedian": 160.5,
+      "runMsMedian": 122.3,
+      "runMsP95": 156,
+      "timedRuns": 90
+    },
+    "patchcore-10pct": {
+      "bytes": 107551347,
+      "gzipBytes": 96413274,
+      "createMsMedian": 1014.4,
+      "fetchMsMedian": 4982.1,
+      "firstRunMsMedian": 1978.1,
+      "runMsMedian": 1774.8,
+      "runMsP95": 2998,
+      "timedRuns": 90
+    },
+    "patchcore-1pct": {
+      "bytes": 20847211,
+      "gzipBytes": 18964421,
+      "createMsMedian": 632.2,
+      "fetchMsMedian": 799.9,
+      "firstRunMsMedian": 329.1,
+      "runMsMedian": 264.4,
+      "runMsP95": 441.1,
+      "timedRuns": 90
+    },
+    "patchcore-1pct-fp16": {
+      "bytes": 16030360,
+      "gzipBytes": 14459957,
+      "createMsMedian": 686,
+      "fetchMsMedian": 607.8,
+      "firstRunMsMedian": 314.7,
+      "runMsMedian": 252.6,
+      "runMsP95": 275.8,
+      "timedRuns": 90
+    }
+  }
+}
